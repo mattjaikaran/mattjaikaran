@@ -42,3 +42,7 @@ Full-stack software engineer in NYC building robust APIs, modern web apps, and n
 - **Full-Stack Applications** — End-to-end web and mobile apps with Python/Django/FastAPI backends and React frontends
 - **CLIs & Developer Tools** — Fast, ergonomic command-line tools in Rust, Python, Bash, and TypeScript.
 - **AI-Powered Products** — Agentic workflows, LLM-powered spec-driven development, and AI-augmented developer tooling.
+
+## Commit hooks
+
+Run once per clone: `git config core.hooksPath scripts/hooks` (blocks bad commit subjects; tests: `python3 scripts/test_commit_subject_check.py`).
